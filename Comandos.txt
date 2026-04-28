@@ -1,0 +1,10 @@
+- Teste funcional:
+npx cypress run
+
+- Teste de carga
+10 usuarios: k6 run k6/inep-load-test.js
+50 usuarios: k6 run k6/inep-stress-test.js
+
+- Teste lighthouse
+Pelo proprio chrome
+
